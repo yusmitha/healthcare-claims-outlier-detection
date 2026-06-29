@@ -1,4 +1,4 @@
-# 🏥 Medicare Claims Analytics — Provider Payment & Outlier Analysis
+# 🏥Healthcare Claims Outlier Detection
 
 [![Live Report](https://img.shields.io/badge/Live%20Report-Zerve-blue)](https://app.zerve.ai/report/96180093-1dce-467a-a36a-e8e44c372e87)
 [![Notebook](https://img.shields.io/badge/Notebook-Zerve-purple)](https://app.zerve.ai/notebook/9387ea61-9870-4315-b288-9c0593a3d852)
